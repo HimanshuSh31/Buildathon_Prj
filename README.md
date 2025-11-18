@@ -399,9 +399,10 @@ This project is developed for educational and demonstration purposes. Please ens
 ## Contact & Support
 
 For questions, suggestions, or support:
-- **Project Developer**: [Your Name]
-- **Email**: [Your Email]
-- **GitHub**: [Your GitHub Profile]
+- **Project Developer**: Himanshu Sharma
+- **Email**: himanshu.sharma3100@gmail.com
+- **GitHub**: https://github.com/HimanshuSh31
+- **Linkedin**: https://www.linkedin.com/in/himanshu-sharma31/
 
 ---
 
